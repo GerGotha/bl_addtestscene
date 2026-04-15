@@ -37,7 +37,7 @@ public class SimpleMountedPlayerMissionController : MissionLogic
         AgentBuildData agentBuildData = new(new BasicBattleAgentOrigin(troopObject2));
         AgentBuildData agentBuildData2 = agentBuildData.InitialPosition(in matrixFrame.origin);
         Vec2 direction = matrixFrame.rotation.f.AsVec2.Normalized();
-        agentBuildData2.InitialDirection(in direction).Controller(Agent.ControllerType.Player);
+        agentBuildData2.InitialDirection(in direction).Controller(AgentControllerType.Player);
         Mission.SpawnAgent(agentBuildData).WieldInitialWeapons();
     }
 

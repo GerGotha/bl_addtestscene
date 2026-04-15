@@ -16,7 +16,7 @@ public static class TestMissions
         return MissionState.OpenNew("MPSkirmishVlandiaLightCav", new MissionInitializerRecord(scene)
         {
             PlayingInCampaignMode = Campaign.Current.GameMode == CampaignGameMode.Campaign,
-            AtmosphereOnCampaign = (Campaign.Current.GameMode == CampaignGameMode.Campaign) ? Campaign.Current.Models.MapWeatherModel.GetAtmosphereModel(MobileParty.MainParty.GetLogicalPosition()) : default,
+            AtmosphereOnCampaign = Campaign.Current.GameMode == CampaignGameMode.Campaign ? Campaign.Current.Models.MapWeatherModel.GetAtmosphereModel(MobileParty.MainParty.Position) : default,
             SceneLevels = sceneLevels
         }, (Mission missionController) => new MissionBehavior[]
         {
@@ -34,7 +34,7 @@ public static class TestMissions
         return MissionState.OpenNew("MPSkirmishKhuzaitHeavyArcher", new MissionInitializerRecord(scene)
         {
             PlayingInCampaignMode = Campaign.Current.GameMode == CampaignGameMode.Campaign,
-            AtmosphereOnCampaign = (Campaign.Current.GameMode == CampaignGameMode.Campaign) ? Campaign.Current.Models.MapWeatherModel.GetAtmosphereModel(MobileParty.MainParty.GetLogicalPosition()) : default,
+            AtmosphereOnCampaign = (Campaign.Current.GameMode == CampaignGameMode.Campaign) ? Campaign.Current.Models.MapWeatherModel.GetAtmosphereModel(MobileParty.MainParty.Position) : default,
             SceneLevels = sceneLevels
         }, (Mission missionController) => new MissionBehavior[]
         {
@@ -53,7 +53,7 @@ public static class TestMissions
         return MissionState.OpenNew("SimpleMountedPlayerMissionController", new MissionInitializerRecord(scene)
         {
             PlayingInCampaignMode = Campaign.Current.GameMode == CampaignGameMode.Campaign,
-            AtmosphereOnCampaign = (Campaign.Current.GameMode == CampaignGameMode.Campaign) ? Campaign.Current.Models.MapWeatherModel.GetAtmosphereModel(MobileParty.MainParty.GetLogicalPosition()) : default,
+            AtmosphereOnCampaign = (Campaign.Current.GameMode == CampaignGameMode.Campaign) ? Campaign.Current.Models.MapWeatherModel.GetAtmosphereModel(MobileParty.MainParty.Position) : default,
             SceneLevels = sceneLevels
         }, (Mission missionController) => new MissionBehavior[]
         {
